@@ -1,16 +1,6 @@
 {
   "bd": [
     {
-      "date": "2026-10-09",
-      "sku_count": 190,
-      "brand_count": 27,
-      "phx_count": 17,
-      "sources": [
-        "safe_crawl"
-      ],
-      "note": "safe_crawl playwright"
-    },
-    {
       "date": "2026-10-19",
       "sku_count": 190,
       "brand_count": 27,
@@ -1096,19 +1086,22 @@
         "safe_crawl"
       ],
       "note": "safe_crawl playwright"
-    }
-  ],
-  "id": [
+    },
     {
-      "date": "2026-10-09",
-      "sku_count": 112,
-      "brand_count": 36,
-      "phx_count": 0,
+      "date": "2026-12-07",
+      "sku_count": 190,
+      "brand_count": 27,
+      "phx_count": 18,
+      "daraz_sku_count": 74,
+      "other_sku_count": 116,
+      "fresh_today_count": 69,
       "sources": [
         "safe_crawl"
       ],
       "note": "safe_crawl playwright"
-    },
+    }
+  ],
+  "id": [
     {
       "date": "2026-10-19",
       "sku_count": 112,
@@ -1805,7 +1798,20 @@
         "safe_crawl"
       ],
       "note": "safe_crawl playwright"
+    },
+    {
+      "date": "2026-12-07",
+      "sku_count": 198,
+      "brand_count": 48,
+      "phx_count": 0,
+      "daraz_sku_count": 0,
+      "other_sku_count": 198,
+      "fresh_today_count": 0,
+      "sources": [
+        "safe_crawl"
+      ],
+      "note": "safe_crawl playwright"
     }
   ],
-  "last_updated": "2026-11-19T09:00:57+08:00"
+  "last_updated": "2026-12-07T14:05:27+08:00"
 }
