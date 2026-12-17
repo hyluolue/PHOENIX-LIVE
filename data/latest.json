@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T16:18:34+08:00",
+  "generated_at": "2026-12-17T16:23:18+08:00",
   "fetch_status": {
     "daraz_bd": "ok (daraz 61 fresh, merged 74 daraz, pool 190, fresh_today 61)",
     "shopee_id": "ok (baseline 141 kept)",
@@ -21,7 +21,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1579868659.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:17:50+08:00",
+        "scraped_at": "2026-12-17T16:22:48+08:00",
         "note": "BDT 1,772"
       },
       {
@@ -32,7 +32,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/mofom-120psi-i434948150.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:17:50+08:00",
+        "scraped_at": "2026-12-17T16:22:48+08:00",
         "note": "BDT 1,054"
       },
       {
@@ -43,7 +43,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/ajwjselling-delicate-fox-motorcycle-mtb-bike-360-raner-s-mtb-bmx-bicycle-i493909640.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:17:50+08:00",
+        "scraped_at": "2026-12-17T16:22:48+08:00",
         "note": "BDT 1,621"
       },
       {
@@ -54,7 +54,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/2021-mtb-360-s-mtb-bmx-i415948973.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:17:50+08:00",
+        "scraped_at": "2026-12-17T16:22:48+08:00",
         "note": "BDT 1,621"
       },
       {
@@ -65,7 +65,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/ajwj-i493896768.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:17:50+08:00",
+        "scraped_at": "2026-12-17T16:22:48+08:00",
         "note": "BDT 1,914"
       },
       {
@@ -76,7 +76,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/electric-bike-ukc1-color-display-ebike-screen-5pin-lcd-display-i1595741204.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:17:50+08:00",
+        "scraped_at": "2026-12-17T16:22:48+08:00",
         "note": "BDT 18,085"
       },
       {
@@ -87,7 +87,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/16-i531816491.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:17:58+08:00",
+        "scraped_at": "2026-12-17T16:22:51+08:00",
         "note": "BDT 9,500"
       },
       {
@@ -98,7 +98,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1608812988.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:17:58+08:00",
+        "scraped_at": "2026-12-17T16:22:51+08:00",
         "note": "BDT 13,050"
       },
       {
@@ -109,7 +109,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1608804755.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:17:58+08:00",
+        "scraped_at": "2026-12-17T16:22:51+08:00",
         "note": "BDT 12,150"
       },
       {
@@ -120,7 +120,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1608828542.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:17:58+08:00",
+        "scraped_at": "2026-12-17T16:22:51+08:00",
         "note": "BDT 12,150"
       },
       {
@@ -131,7 +131,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1608824701.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:17:58+08:00",
+        "scraped_at": "2026-12-17T16:22:51+08:00",
         "note": "BDT 13,050"
       },
       {
@@ -142,7 +142,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/bmw-m6-i1588109919.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:02+08:00",
+        "scraped_at": "2026-12-17T16:22:53+08:00",
         "note": "BDT 27,600"
       },
       {
@@ -153,7 +153,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/bmw-m6-i1586806371.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:02+08:00",
+        "scraped_at": "2026-12-17T16:22:53+08:00",
         "note": "BDT 25,800"
       },
       {
@@ -164,7 +164,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/20-20-i1617253326.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:02+08:00",
+        "scraped_at": "2026-12-17T16:22:53+08:00",
         "note": "BDT 11,610"
       },
       {
@@ -175,7 +175,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/16-12-i1617239747.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:02+08:00",
+        "scraped_at": "2026-12-17T16:22:53+08:00",
         "note": "BDT 10,710"
       },
       {
@@ -186,7 +186,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1617233766.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:02+08:00",
+        "scraped_at": "2026-12-17T16:22:53+08:00",
         "note": "BDT 9,810"
       },
       {
@@ -197,7 +197,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/playtime-88186-i333070592.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:05+08:00",
+        "scraped_at": "2026-12-17T16:22:55+08:00",
         "note": "BDT 3,000"
       },
       {
@@ -208,7 +208,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i354403223.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:05+08:00",
+        "scraped_at": "2026-12-17T16:22:56+08:00",
         "note": "BDT 8,000"
       },
       {
@@ -219,7 +219,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/rfl-jim-jolly-playtime-i537996653.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:05+08:00",
+        "scraped_at": "2026-12-17T16:22:56+08:00",
         "note": "BDT 2,662"
       },
       {
@@ -230,7 +230,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i545837364.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:05+08:00",
+        "scraped_at": "2026-12-17T16:22:56+08:00",
         "note": "BDT 1,134"
       },
       {
@@ -241,7 +241,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/18-i568570818.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:05+08:00",
+        "scraped_at": "2026-12-17T16:22:56+08:00",
         "note": "BDT 1,206"
       },
       {
@@ -252,7 +252,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1601714456.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:06+08:00",
+        "scraped_at": "2026-12-17T16:22:56+08:00",
         "note": "BDT 13,500"
       },
       {
@@ -263,7 +263,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/begasso-i1576195937.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:08+08:00",
+        "scraped_at": "2026-12-17T16:22:58+08:00",
         "note": "BDT 24,900"
       },
       {
@@ -274,7 +274,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/begasso-i226676395.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:09+08:00",
+        "scraped_at": "2026-12-17T16:22:58+08:00",
         "note": "BDT 25,800"
       },
       {
@@ -285,7 +285,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i546952670.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:09+08:00",
+        "scraped_at": "2026-12-17T16:22:58+08:00",
         "note": "BDT 1,282"
       },
       {
@@ -296,7 +296,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i546091737.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:09+08:00",
+        "scraped_at": "2026-12-17T16:22:58+08:00",
         "note": "BDT 1,093"
       },
       {
@@ -307,7 +307,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1611923415.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:12+08:00",
+        "scraped_at": "2026-12-17T16:23:00+08:00",
         "note": "BDT 15,750"
       },
       {
@@ -318,7 +318,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1611915618.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:12+08:00",
+        "scraped_at": "2026-12-17T16:23:00+08:00",
         "note": "BDT 18,900"
       },
       {
@@ -329,7 +329,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i192003379.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:14+08:00",
+        "scraped_at": "2026-12-17T16:23:02+08:00",
         "note": "BDT 3,500"
       },
       {
@@ -340,7 +340,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/2024-i351613819.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:14+08:00",
+        "scraped_at": "2026-12-17T16:23:03+08:00",
         "note": "BDT 85,000"
       },
       {
@@ -351,7 +351,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/duranta-electric-cycle-e-rider-101-250w-bldc-motor-108ah-removable-lithium-battery-shimano-7-speed-26-alloy-frame-40-45km-range-free-delivery-i1616173303.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:14+08:00",
+        "scraped_at": "2026-12-17T16:23:03+08:00",
         "note": "BDT 25,193"
       },
       {
@@ -362,7 +362,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/duranta-e-rider-101-w-bldc-108ah-shimano-7-26-40-45km-i1599408888.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:14+08:00",
+        "scraped_at": "2026-12-17T16:23:03+08:00",
         "note": "BDT 21,713"
       },
       {
@@ -373,7 +373,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/duranta-e-rider-101-w-bldc-108ah-shimano-7-26-40-45km-i1587454221.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:14+08:00",
+        "scraped_at": "2026-12-17T16:23:03+08:00",
         "note": "BDT 39,150"
       },
       {
@@ -384,7 +384,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/21-spd-x-800-26-i474931041.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:14+08:00",
+        "scraped_at": "2026-12-17T16:23:03+08:00",
         "note": "BDT 19,200"
       },
       {
@@ -395,7 +395,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/fd5021-i1612095211.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:15+08:00",
+        "scraped_at": "2026-12-17T16:23:03+08:00",
         "note": "BDT 40,920"
       },
       {
@@ -406,7 +406,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/fd5021-i1599877955.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:15+08:00",
+        "scraped_at": "2026-12-17T16:23:03+08:00",
         "note": "BDT 46,800"
       },
       {
@@ -417,7 +417,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i546045852.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:17+08:00",
+        "scraped_at": "2026-12-17T16:23:05+08:00",
         "note": "BDT 4,545"
       },
       {
@@ -428,7 +428,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/mt15-i1591750054.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:17+08:00",
+        "scraped_at": "2026-12-17T16:23:05+08:00",
         "note": "BDT 1,287"
       },
       {
@@ -439,7 +439,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/140kg-i141212806.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:19+08:00",
+        "scraped_at": "2026-12-17T16:23:07+08:00",
         "note": "BDT 19,000"
       },
       {
@@ -450,7 +450,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/3c-victoryegle-2022-i343246138.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:19+08:00",
+        "scraped_at": "2026-12-17T16:23:07+08:00",
         "note": "BDT 1,810"
       },
       {
@@ -461,7 +461,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/lejia-2022-i343243313.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:19+08:00",
+        "scraped_at": "2026-12-17T16:23:07+08:00",
         "note": "BDT 1,230"
       },
       {
@@ -472,7 +472,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/3c-i332159737.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:20+08:00",
+        "scraped_at": "2026-12-17T16:23:07+08:00",
         "note": "BDT 1,738"
       },
       {
@@ -483,7 +483,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/3c-victoryegle-diy-i332148762.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:20+08:00",
+        "scraped_at": "2026-12-17T16:23:07+08:00",
         "note": "BDT 1,832"
       },
       {
@@ -494,7 +494,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/lejia-te-110-i342945634.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:20+08:00",
+        "scraped_at": "2026-12-17T16:23:07+08:00",
         "note": "BDT 1,769"
       },
       {
@@ -505,7 +505,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i415828928.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:22+08:00",
+        "scraped_at": "2026-12-17T16:23:09+08:00",
         "note": "BDT 1,678"
       },
       {
@@ -516,7 +516,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i318750968.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:22+08:00",
+        "scraped_at": "2026-12-17T16:23:10+08:00",
         "note": "BDT 8,500"
       },
       {
@@ -527,7 +527,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/rfl-i1574453206.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:22+08:00",
+        "scraped_at": "2026-12-17T16:23:10+08:00",
         "note": "BDT 2,517"
       },
       {
@@ -538,7 +538,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1573728411.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:22+08:00",
+        "scraped_at": "2026-12-17T16:23:10+08:00",
         "note": "BDT 1,466"
       },
       {
@@ -549,7 +549,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/ykywbike-i548654562.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:23+08:00",
+        "scraped_at": "2026-12-17T16:23:10+08:00",
         "note": "BDT 1,705"
       },
       {
@@ -560,7 +560,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1581437789.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:28+08:00",
+        "scraped_at": "2026-12-17T16:23:12+08:00",
         "note": "BDT 1,429"
       },
       {
@@ -571,7 +571,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1580203386.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:28+08:00",
+        "scraped_at": "2026-12-17T16:23:12+08:00",
         "note": "BDT 2,580"
       },
       {
@@ -582,7 +582,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/y-i1580428666.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:28+08:00",
+        "scraped_at": "2026-12-17T16:23:12+08:00",
         "note": "BDT 3,530"
       },
       {
@@ -593,7 +593,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/fzv2-ar-cariar-i540087954.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:28+08:00",
+        "scraped_at": "2026-12-17T16:23:12+08:00",
         "note": "BDT 1,948"
       },
       {
@@ -604,7 +604,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1585340649.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:28+08:00",
+        "scraped_at": "2026-12-17T16:23:12+08:00",
         "note": "BDT 1,153"
       },
       {
@@ -615,7 +615,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/hassns-i546085100.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:30+08:00",
+        "scraped_at": "2026-12-17T16:23:14+08:00",
         "note": "BDT 1,338"
       },
       {
@@ -626,7 +626,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1582935809.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:30+08:00",
+        "scraped_at": "2026-12-17T16:23:14+08:00",
         "note": "BDT 54,499"
       },
       {
@@ -637,7 +637,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1584910753.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:30+08:00",
+        "scraped_at": "2026-12-17T16:23:14+08:00",
         "note": "BDT 120,000"
       },
       {
@@ -648,7 +648,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1613152864.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:33+08:00",
+        "scraped_at": "2026-12-17T16:23:16+08:00",
         "note": "BDT 5,500"
       },
       {
@@ -659,7 +659,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/r1-qd1900s-i526623632.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:33+08:00",
+        "scraped_at": "2026-12-17T16:23:16+08:00",
         "note": "BDT 28,999"
       },
       {
@@ -670,7 +670,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i517788514.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:33+08:00",
+        "scraped_at": "2026-12-17T16:23:16+08:00",
         "note": "BDT 34,999"
       },
       {
@@ -681,7 +681,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i546084449.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:18:33+08:00",
+        "scraped_at": "2026-12-17T16:23:16+08:00",
         "note": "BDT 1,211"
       },
       {
@@ -7112,7 +7112,7 @@
       }
     ]
   },
-  "gen_at": "2026-12-17T16:18:34+08:00",
+  "gen_at": "2026-12-17T16:23:18+08:00",
   "brand_metrics": {
     "computed_at": "2026-10-28T12:08:04+08:00",
     "method": "V2.9.47 (跟 V2.9.42 前端 5 Tab 跨 Tab 统一): score = (min(sku/20,1)*100*0.20) + (min(asp/30K,1)*100*0.30) + (high_tier_pct*100*0.20) + (min(max/50K,1)*100*0.20) + (in_stock_rate*100*0.10)",
@@ -8944,11 +8944,11 @@
   },
   "source_query": "V2.9.98-P1 safe_crawl playwright: 13 BD queries, source-scoped threshold + merge write",
   "data_freshness": {
-    "computed_at": "2026-12-17T16:18:34+08:00",
+    "computed_at": "2026-12-17T16:23:18+08:00",
     "bd": {
       "daraz_total": 74,
       "daraz_fresh_today": 61,
-      "daraz_latest_scraped_at": "2026-12-17T16:18:33+08:00",
+      "daraz_latest_scraped_at": "2026-12-17T16:23:16+08:00",
       "other_total": 116,
       "crawl_source": "playwright daraz bd, 13 queries"
     },
