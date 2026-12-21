@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T16:23:18+08:00",
+  "generated_at": "2026-12-21T12:41:44+08:00",
   "fetch_status": {
-    "daraz_bd": "ok (daraz 61 fresh, merged 74 daraz, pool 190, fresh_today 61)",
+    "daraz_bd": "ok (daraz 56 fresh, merged 74 daraz, pool 190, fresh_today 56)",
     "shopee_id": "ok (baseline 141 kept)",
     "tokopedia": "ok (baseline kept)",
     "news_bd": "ok",
@@ -21,7 +21,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1579868659.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:48+08:00",
+        "scraped_at": "2026-12-21T12:41:02+08:00",
         "note": "BDT 1,772"
       },
       {
@@ -32,7 +32,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/mofom-120psi-i434948150.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:48+08:00",
+        "scraped_at": "2026-12-21T12:41:02+08:00",
         "note": "BDT 1,054"
       },
       {
@@ -43,7 +43,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/ajwjselling-delicate-fox-motorcycle-mtb-bike-360-raner-s-mtb-bmx-bicycle-i493909640.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:48+08:00",
+        "scraped_at": "2026-12-21T12:41:02+08:00",
         "note": "BDT 1,621"
       },
       {
@@ -54,7 +54,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/2021-mtb-360-s-mtb-bmx-i415948973.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:48+08:00",
+        "scraped_at": "2026-12-21T12:41:02+08:00",
         "note": "BDT 1,621"
       },
       {
@@ -65,7 +65,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/ajwj-i493896768.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:48+08:00",
+        "scraped_at": "2026-12-21T12:41:02+08:00",
         "note": "BDT 1,914"
       },
       {
@@ -76,19 +76,8 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/electric-bike-ukc1-color-display-ebike-screen-5pin-lcd-display-i1595741204.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:48+08:00",
+        "scraped_at": "2026-12-21T12:41:02+08:00",
         "note": "BDT 18,085"
-      },
-      {
-        "brand": "Phoenix",
-        "model": "bicycle 16 ladies",
-        "platform": "Daraz BD (Phoenix bicycle)",
-        "price": 9500,
-        "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/16-i531816491.html",
-        "is_new": true,
-        "scraped_at": "2026-12-17T16:22:51+08:00",
-        "note": "BDT 9,500"
       },
       {
         "brand": "Phoenix",
@@ -98,8 +87,19 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1608812988.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:51+08:00",
+        "scraped_at": "2026-12-21T12:41:05+08:00",
         "note": "BDT 13,050"
+      },
+      {
+        "brand": "Phoenix",
+        "model": "bicycle 16 ladies",
+        "platform": "Daraz BD (Phoenix bicycle)",
+        "price": 9500,
+        "currency": "BDT",
+        "url": "https://www.daraz.com.bd/products/16-i531816491.html",
+        "is_new": true,
+        "scraped_at": "2026-12-21T12:41:05+08:00",
+        "note": "BDT 9,500"
       },
       {
         "brand": "Phoenix",
@@ -109,7 +109,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1608804755.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:51+08:00",
+        "scraped_at": "2026-12-21T12:41:05+08:00",
         "note": "BDT 12,150"
       },
       {
@@ -120,7 +120,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1608828542.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:51+08:00",
+        "scraped_at": "2026-12-21T12:41:05+08:00",
         "note": "BDT 12,150"
       },
       {
@@ -131,8 +131,19 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1608824701.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:51+08:00",
+        "scraped_at": "2026-12-21T12:41:05+08:00",
         "note": "BDT 13,050"
+      },
+      {
+        "brand": "Generic",
+        "model": "Levant Brand Team Series 20 \" Size Red Color Bicycle",
+        "platform": "Daraz BD (Phoenix bicycle)",
+        "price": 14130,
+        "currency": "BDT",
+        "url": "https://www.daraz.com.bd/products/20-i1617475379.html",
+        "is_new": true,
+        "scraped_at": "2026-12-21T12:41:05+08:00",
+        "note": "BDT 14,130"
       },
       {
         "brand": "Generic",
@@ -142,7 +153,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/bmw-m6-i1588109919.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:53+08:00",
+        "scraped_at": "2026-12-21T12:41:07+08:00",
         "note": "BDT 27,600"
       },
       {
@@ -153,41 +164,52 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/bmw-m6-i1586806371.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:53+08:00",
+        "scraped_at": "2026-12-21T12:41:07+08:00",
         "note": "BDT 25,800"
       },
       {
         "brand": "Generic",
-        "model": "Highland Rock 20\" Blue- Color-Bicycle For Boy - Stylish And Comfortable 20\" Baby",
+        "model": "Commando Bike- Tricycle For Baby & Kids With Music- Red (2-5 Years)",
         "platform": "Daraz BD (Marine bicycle)",
-        "price": 11610,
+        "price": 3420,
         "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/20-20-i1617253326.html",
+        "url": "https://www.daraz.com.bd/products/-i562229768.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:53+08:00",
-        "note": "BDT 11,610"
+        "scraped_at": "2026-12-21T12:41:07+08:00",
+        "note": "BDT 3,420"
       },
       {
         "brand": "Generic",
-        "model": "Highland Rock 16\" Neon Yellow- Color-Bicycle For Boy - Stylish And Comfortable 1",
+        "model": "RFL Thunder 20 inch Bicycle",
         "platform": "Daraz BD (Marine bicycle)",
-        "price": 10710,
+        "price": 9500,
         "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/16-12-i1617239747.html",
+        "url": "https://www.daraz.com.bd/products/-i563557291.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:53+08:00",
-        "note": "BDT 10,710"
+        "scraped_at": "2026-12-21T12:41:07+08:00",
+        "note": "BDT 9,500"
       },
       {
         "brand": "Generic",
-        "model": "Highland Rock 12\" Neon Yellow - Color-Bicycle For Boy - Stylish And Comfortable ",
+        "model": "BMW M6 Folding Bicycle | Silver | 26 Inches | Alloy Wheel | 06 Knives | Double S",
         "platform": "Daraz BD (Marine bicycle)",
-        "price": 9810,
+        "price": 29000,
         "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/-i1617233766.html",
+        "url": "https://www.daraz.com.bd/products/bmw-m6-i1588211415.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:53+08:00",
-        "note": "BDT 9,810"
+        "scraped_at": "2026-12-21T12:41:07+08:00",
+        "note": "BDT 29,000"
+      },
+      {
+        "brand": "Generic",
+        "model": "Levant Brand Gravity Series 26\" Size Red Color Bicycle",
+        "platform": "Daraz BD (Giant bicycle)",
+        "price": 15480,
+        "currency": "BDT",
+        "url": "https://www.daraz.com.bd/products/-i1618830666.html",
+        "is_new": true,
+        "scraped_at": "2026-12-21T12:41:09+08:00",
+        "note": "BDT 15,480"
       },
       {
         "brand": "Generic",
@@ -197,7 +219,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/playtime-88186-i333070592.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:55+08:00",
+        "scraped_at": "2026-12-21T12:41:09+08:00",
         "note": "BDT 3,000"
       },
       {
@@ -208,7 +230,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i354403223.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:56+08:00",
+        "scraped_at": "2026-12-21T12:41:09+08:00",
         "note": "BDT 8,000"
       },
       {
@@ -219,7 +241,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/rfl-jim-jolly-playtime-i537996653.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:56+08:00",
+        "scraped_at": "2026-12-21T12:41:09+08:00",
         "note": "BDT 2,662"
       },
       {
@@ -230,19 +252,8 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i545837364.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:56+08:00",
+        "scraped_at": "2026-12-21T12:41:09+08:00",
         "note": "BDT 1,134"
-      },
-      {
-        "brand": "Generic",
-        "model": "1:8 Alloy mountain bike model with base - features realistic gears and dual susp",
-        "platform": "Daraz BD (Giant bicycle)",
-        "price": 1206,
-        "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/18-i568570818.html",
-        "is_new": true,
-        "scraped_at": "2026-12-17T16:22:56+08:00",
-        "note": "BDT 1,206"
       },
       {
         "brand": "Generic",
@@ -252,8 +263,19 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1601714456.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:56+08:00",
+        "scraped_at": "2026-12-21T12:41:09+08:00",
         "note": "BDT 13,500"
+      },
+      {
+        "brand": "Generic",
+        "model": "1:8 Alloy mountain bike model with base - features realistic gears and dual susp",
+        "platform": "Daraz BD (Giant bicycle)",
+        "price": 1206,
+        "currency": "BDT",
+        "url": "https://www.daraz.com.bd/products/18-i568570818.html",
+        "is_new": true,
+        "scraped_at": "2026-12-21T12:41:09+08:00",
+        "note": "BDT 1,206"
       },
       {
         "brand": "Generic",
@@ -263,41 +285,30 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/begasso-i1576195937.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:58+08:00",
+        "scraped_at": "2026-12-21T12:41:11+08:00",
         "note": "BDT 24,900"
       },
       {
         "brand": "Generic",
-        "model": "Begasso Folding Bicycle | 26 Inch | Alloy Wheel | 6 Nives | Double Suspension | ",
+        "model": "Levant Brand Friction Series 26\" Size Silver Color Bicycle",
         "platform": "Daraz BD (Polygon bicycle)",
-        "price": 25800,
+        "price": 15750,
         "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/begasso-i226676395.html",
+        "url": "https://www.daraz.com.bd/products/-i1617463398.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:58+08:00",
-        "note": "BDT 25,800"
+        "scraped_at": "2026-12-21T12:41:11+08:00",
+        "note": "BDT 15,750"
       },
       {
         "brand": "Generic",
-        "model": "Alloy Bicycle Model - Road and Mountain Bike Adult Children Toys, Great Easter G",
+        "model": "Levant Brand Team Series 24 \" Size Silver Color Bicycle",
         "platform": "Daraz BD (Polygon bicycle)",
-        "price": 1282,
+        "price": 15480,
         "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/-i546952670.html",
+        "url": "https://www.daraz.com.bd/products/24-i1618830811.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:22:58+08:00",
-        "note": "BDT 1,282"
-      },
-      {
-        "brand": "Generic",
-        "model": "Vintage Metal Mountain Bike Model Desktop Mini Alloy Classic Bicycle Toy Die-Cas",
-        "platform": "Daraz BD (Polygon bicycle)",
-        "price": 1093,
-        "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/-i546091737.html",
-        "is_new": true,
-        "scraped_at": "2026-12-17T16:22:58+08:00",
-        "note": "BDT 1,093"
+        "scraped_at": "2026-12-21T12:41:11+08:00",
+        "note": "BDT 15,480"
       },
       {
         "brand": "Generic",
@@ -307,7 +318,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1611923415.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:00+08:00",
+        "scraped_at": "2026-12-21T12:41:12+08:00",
         "note": "BDT 15,750"
       },
       {
@@ -318,8 +329,19 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1611915618.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:00+08:00",
+        "scraped_at": "2026-12-21T12:41:12+08:00",
         "note": "BDT 18,900"
+      },
+      {
+        "brand": "Generic",
+        "model": "European bikes 1:8 Alloy Mountain Bike Model With Base Features Realistic Gears ",
+        "platform": "Daraz BD (Veloce bicycle)",
+        "price": 1860,
+        "currency": "BDT",
+        "url": "https://www.daraz.com.bd/products/-i1617592951.html",
+        "is_new": true,
+        "scraped_at": "2026-12-21T12:41:12+08:00",
+        "note": "BDT 1,860"
       },
       {
         "brand": "Duranta",
@@ -329,7 +351,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i192003379.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:02+08:00",
+        "scraped_at": "2026-12-21T12:41:14+08:00",
         "note": "BDT 3,500"
       },
       {
@@ -340,19 +362,8 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/2024-i351613819.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:03+08:00",
+        "scraped_at": "2026-12-21T12:41:14+08:00",
         "note": "BDT 85,000"
-      },
-      {
-        "brand": "Duranta",
-        "model": "Electric Cycle E-Rider-101 250W BLDC Motor | 10.8Ah Removabl",
-        "platform": "Daraz BD (Duranta bicycle)",
-        "price": 25193,
-        "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/duranta-electric-cycle-e-rider-101-250w-bldc-motor-108ah-removable-lithium-battery-shimano-7-speed-26-alloy-frame-40-45km-range-free-delivery-i1616173303.html",
-        "is_new": true,
-        "scraped_at": "2026-12-17T16:23:03+08:00",
-        "note": "BDT 25,193"
       },
       {
         "brand": "Duranta",
@@ -362,19 +373,30 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/duranta-e-rider-101-w-bldc-108ah-shimano-7-26-40-45km-i1599408888.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:03+08:00",
+        "scraped_at": "2026-12-21T12:41:14+08:00",
         "note": "BDT 21,713"
       },
       {
         "brand": "Duranta",
         "model": "Electric Cycle E-Rider-101 250W BLDC Motor | 10.8Ah Removabl",
         "platform": "Daraz BD (Duranta bicycle)",
-        "price": 39150,
+        "price": 30145,
+        "currency": "BDT",
+        "url": "https://www.daraz.com.bd/products/duranta-electric-cycle-e-rider-101-250w-bldc-motor-108ah-removable-lithium-battery-shimano-7-speed-26-alloy-frame-40-45km-range-free-delivery-i1616173303.html",
+        "is_new": true,
+        "scraped_at": "2026-12-21T12:41:14+08:00",
+        "note": "BDT 30,145"
+      },
+      {
+        "brand": "Duranta",
+        "model": "Electric Cycle E-Rider-101 250W BLDC Motor | 10.8Ah Removabl",
+        "platform": "Daraz BD (Duranta bicycle)",
+        "price": 43500,
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/duranta-e-rider-101-w-bldc-108ah-shimano-7-26-40-45km-i1587454221.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:03+08:00",
-        "note": "BDT 39,150"
+        "scraped_at": "2026-12-21T12:41:14+08:00",
+        "note": "BDT 43,500"
       },
       {
         "brand": "Duranta",
@@ -384,30 +406,8 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/21-spd-x-800-26-i474931041.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:03+08:00",
+        "scraped_at": "2026-12-21T12:41:14+08:00",
         "note": "BDT 19,200"
-      },
-      {
-        "brand": "Generic",
-        "model": "Recumbent Bike Premium Quality FD5021 Best",
-        "platform": "Daraz BD (Duranta bicycle)",
-        "price": 40920,
-        "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/fd5021-i1612095211.html",
-        "is_new": true,
-        "scraped_at": "2026-12-17T16:23:03+08:00",
-        "note": "BDT 40,920"
-      },
-      {
-        "brand": "Generic",
-        "model": "Recumbent Bike Premium Quality FD5021",
-        "platform": "Daraz BD (Duranta bicycle)",
-        "price": 46800,
-        "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/fd5021-i1599877955.html",
-        "is_new": true,
-        "scraped_at": "2026-12-17T16:23:03+08:00",
-        "note": "BDT 46,800"
       },
       {
         "brand": "Generic",
@@ -417,85 +417,8 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i546045852.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:05+08:00",
+        "scraped_at": "2026-12-21T12:41:16+08:00",
         "note": "BDT 4,545"
-      },
-      {
-        "brand": "Generic",
-        "model": "MT15 Bike Back cariar premium quality with handle",
-        "platform": "Daraz BD (Foxter bicycle)",
-        "price": 1287,
-        "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/mt15-i1591750054.html",
-        "is_new": true,
-        "scraped_at": "2026-12-17T16:23:05+08:00",
-        "note": "BDT 1,287"
-      },
-      {
-        "brand": "Generic",
-        "model": "Spinning bike user max 140kg",
-        "platform": "Daraz BD (Decathlon bicycle)",
-        "price": 19000,
-        "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/140kg-i141212806.html",
-        "is_new": true,
-        "scraped_at": "2026-12-17T16:23:07+08:00",
-        "note": "BDT 19,000"
-      },
-      {
-        "brand": "Generic",
-        "model": "【3C VictoryEagle】2022 Mini Folding Bicycle, Alloy Mountain Bike Yellow/Red/Blue",
-        "platform": "Daraz BD (Decathlon bicycle)",
-        "price": 1810,
-        "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/3c-victoryegle-2022-i343246138.html",
-        "is_new": true,
-        "scraped_at": "2026-12-17T16:23:07+08:00",
-        "note": "BDT 1,810"
-      },
-      {
-        "brand": "Generic",
-        "model": "【Lejia】2022 Mini Folding Alloy Folding Mountain Bike Model,",
-        "platform": "Daraz BD (Decathlon bicycle)",
-        "price": 1230,
-        "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/lejia-2022-i343243313.html",
-        "is_new": true,
-        "scraped_at": "2026-12-17T16:23:07+08:00",
-        "note": "BDT 1,230"
-      },
-      {
-        "brand": "Generic",
-        "model": "【3C VictoryEagle】Alloy Bicycle Mini BMX Fixie Bike Boys Toy Creative （Just a toy",
-        "platform": "Daraz BD (Decathlon bicycle)",
-        "price": 1738,
-        "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/3c-i332159737.html",
-        "is_new": true,
-        "scraped_at": "2026-12-17T16:23:07+08:00",
-        "note": "BDT 1,738"
-      },
-      {
-        "brand": "Generic",
-        "model": "【3C VictoryEagle】New DIY Mini Finger Bicycle Alloy Bike Model Simulation Mountai",
-        "platform": "Daraz BD (Decathlon bicycle)",
-        "price": 1832,
-        "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/3c-victoryegle-diy-i332148762.html",
-        "is_new": true,
-        "scraped_at": "2026-12-17T16:23:07+08:00",
-        "note": "BDT 1,832"
-      },
-      {
-        "brand": "Generic",
-        "model": "【Lejia】TE 1:10 Diecast Bicycle Road Bike Model Cycling For Kids",
-        "platform": "Daraz BD (Decathlon bicycle)",
-        "price": 1769,
-        "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/lejia-te-110-i342945634.html",
-        "is_new": true,
-        "scraped_at": "2026-12-17T16:23:07+08:00",
-        "note": "BDT 1,769"
       },
       {
         "brand": "Generic",
@@ -505,7 +428,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i415828928.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:09+08:00",
+        "scraped_at": "2026-12-21T12:41:37+08:00",
         "note": "BDT 1,678"
       },
       {
@@ -516,7 +439,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i318750968.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:10+08:00",
+        "scraped_at": "2026-12-21T12:41:38+08:00",
         "note": "BDT 8,500"
       },
       {
@@ -527,19 +450,19 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/rfl-i1574453206.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:10+08:00",
+        "scraped_at": "2026-12-21T12:41:38+08:00",
         "note": "BDT 2,517"
       },
       {
         "brand": "Generic",
         "model": "Bicycle Bags Bike Top Front Tube Frame Bag Touchscreen Phone Holder Case Storage",
         "platform": "Daraz BD (Firefox bicycle)",
-        "price": 1466,
+        "price": 1464,
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1573728411.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:10+08:00",
-        "note": "BDT 1,466"
+        "scraped_at": "2026-12-21T12:41:38+08:00",
+        "note": "BDT 1,464"
       },
       {
         "brand": "Generic",
@@ -549,8 +472,19 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/ykywbike-i548654562.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:10+08:00",
+        "scraped_at": "2026-12-21T12:41:38+08:00",
         "note": "BDT 1,705"
+      },
+      {
+        "brand": "Generic",
+        "model": "RFL Playtime Royal Bike Free Delivery All Over Bangladesh",
+        "platform": "Daraz BD (road bike bangladesh)",
+        "price": 1129,
+        "currency": "BDT",
+        "url": "https://www.daraz.com.bd/products/-i1581469214.html",
+        "is_new": true,
+        "scraped_at": "2026-12-21T12:41:39+08:00",
+        "note": "BDT 1,129"
       },
       {
         "brand": "Generic",
@@ -560,7 +494,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1581437789.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:12+08:00",
+        "scraped_at": "2026-12-21T12:41:39+08:00",
         "note": "BDT 1,429"
       },
       {
@@ -571,7 +505,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1580203386.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:12+08:00",
+        "scraped_at": "2026-12-21T12:41:39+08:00",
         "note": "BDT 2,580"
       },
       {
@@ -582,19 +516,8 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/y-i1580428666.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:12+08:00",
+        "scraped_at": "2026-12-21T12:41:39+08:00",
         "note": "BDT 3,530"
-      },
-      {
-        "brand": "Generic",
-        "model": "Fzv2 Bike ar back cariar",
-        "platform": "Daraz BD (road bike bangladesh)",
-        "price": 1948,
-        "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/fzv2-ar-cariar-i540087954.html",
-        "is_new": true,
-        "scraped_at": "2026-12-17T16:23:12+08:00",
-        "note": "BDT 1,948"
       },
       {
         "brand": "Generic",
@@ -604,8 +527,30 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1585340649.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:12+08:00",
+        "scraped_at": "2026-12-21T12:41:39+08:00",
         "note": "BDT 1,153"
+      },
+      {
+        "brand": "Generic",
+        "model": "Fzv2 Bike ar back cariar",
+        "platform": "Daraz BD (road bike bangladesh)",
+        "price": 1948,
+        "currency": "BDT",
+        "url": "https://www.daraz.com.bd/products/fzv2-ar-cariar-i540087954.html",
+        "is_new": true,
+        "scraped_at": "2026-12-21T12:41:39+08:00",
+        "note": "BDT 1,948"
+      },
+      {
+        "brand": "Generic",
+        "model": "2025 High Quality Hybrid Electric Bike with Four Wheels Popular Choice Power Sup",
+        "platform": "Daraz BD (hybrid bike bangladesh)",
+        "price": 320000,
+        "currency": "BDT",
+        "url": "https://www.daraz.com.bd/products/2025-high-quality-hybrid-electric-bike-with-four-wheels-popular-choice-power-supply-lithium-battery-i535975671.html",
+        "is_new": true,
+        "scraped_at": "2026-12-21T12:41:41+08:00",
+        "note": "BDT 320,000"
       },
       {
         "brand": "Generic",
@@ -615,7 +560,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/hassns-i546085100.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:14+08:00",
+        "scraped_at": "2026-12-21T12:41:41+08:00",
         "note": "BDT 1,338"
       },
       {
@@ -626,7 +571,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1582935809.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:14+08:00",
+        "scraped_at": "2026-12-21T12:41:41+08:00",
         "note": "BDT 54,499"
       },
       {
@@ -637,19 +582,8 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i1584910753.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:14+08:00",
+        "scraped_at": "2026-12-21T12:41:41+08:00",
         "note": "BDT 120,000"
-      },
-      {
-        "brand": "Generic",
-        "model": "Premium Kids TriCycle with Push Handle & Basket",
-        "platform": "Daraz BD (bicycle BD)",
-        "price": 5500,
-        "currency": "BDT",
-        "url": "https://www.daraz.com.bd/products/-i1613152864.html",
-        "is_new": true,
-        "scraped_at": "2026-12-17T16:23:16+08:00",
-        "note": "BDT 5,500"
       },
       {
         "brand": "Generic",
@@ -659,8 +593,19 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/r1-qd1900s-i526623632.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:16+08:00",
+        "scraped_at": "2026-12-21T12:41:43+08:00",
         "note": "BDT 28,999"
+      },
+      {
+        "brand": "Generic",
+        "model": "【3C VictoryEagle】2022 Mini Folding Bicycle, Alloy Mountain Bike Yellow/Red/Blue",
+        "platform": "Daraz BD (bicycle BD)",
+        "price": 1810,
+        "currency": "BDT",
+        "url": "https://www.daraz.com.bd/products/3c-victoryegle-2022-i343246138.html",
+        "is_new": true,
+        "scraped_at": "2026-12-21T12:41:43+08:00",
+        "note": "BDT 1,810"
       },
       {
         "brand": "Generic",
@@ -670,7 +615,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i517788514.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:16+08:00",
+        "scraped_at": "2026-12-21T12:41:43+08:00",
         "note": "BDT 34,999"
       },
       {
@@ -681,7 +626,7 @@
         "currency": "BDT",
         "url": "https://www.daraz.com.bd/products/-i546084449.html",
         "is_new": true,
-        "scraped_at": "2026-12-17T16:23:16+08:00",
+        "scraped_at": "2026-12-21T12:41:43+08:00",
         "note": "BDT 1,211"
       },
       {
@@ -826,6 +771,61 @@
         "is_new": true,
         "scraped_at": "2026-11-19T09:00:22+08:00",
         "note": "BDT 12,000"
+      },
+      {
+        "brand": "Generic",
+        "model": "Highland Rock 20\" Blue- Color-Bicycle For Boy - Stylish And Comfortable 20\" Baby",
+        "platform": "Daraz BD (Marine bicycle)",
+        "price": 11610,
+        "currency": "BDT",
+        "url": "https://www.daraz.com.bd/products/20-20-i1617253326.html",
+        "is_new": true,
+        "scraped_at": "2026-12-17T16:22:53+08:00",
+        "note": "BDT 11,610"
+      },
+      {
+        "brand": "Generic",
+        "model": "Highland Rock 16\" Neon Yellow- Color-Bicycle For Boy - Stylish And Comfortable 1",
+        "platform": "Daraz BD (Marine bicycle)",
+        "price": 10710,
+        "currency": "BDT",
+        "url": "https://www.daraz.com.bd/products/16-12-i1617239747.html",
+        "is_new": true,
+        "scraped_at": "2026-12-17T16:22:53+08:00",
+        "note": "BDT 10,710"
+      },
+      {
+        "brand": "Generic",
+        "model": "Highland Rock 12\" Neon Yellow - Color-Bicycle For Boy - Stylish And Comfortable ",
+        "platform": "Daraz BD (Marine bicycle)",
+        "price": 9810,
+        "currency": "BDT",
+        "url": "https://www.daraz.com.bd/products/-i1617233766.html",
+        "is_new": true,
+        "scraped_at": "2026-12-17T16:22:53+08:00",
+        "note": "BDT 9,810"
+      },
+      {
+        "brand": "Generic",
+        "model": "Begasso Folding Bicycle | 26 Inch | Alloy Wheel | 6 Nives | Double Suspension | ",
+        "platform": "Daraz BD (Polygon bicycle)",
+        "price": 25800,
+        "currency": "BDT",
+        "url": "https://www.daraz.com.bd/products/begasso-i226676395.html",
+        "is_new": true,
+        "scraped_at": "2026-12-17T16:22:58+08:00",
+        "note": "BDT 25,800"
+      },
+      {
+        "brand": "Generic",
+        "model": "Alloy Bicycle Model - Road and Mountain Bike Adult Children Toys, Great Easter G",
+        "platform": "Daraz BD (Polygon bicycle)",
+        "price": 1282,
+        "currency": "BDT",
+        "url": "https://www.daraz.com.bd/products/-i546952670.html",
+        "is_new": true,
+        "scraped_at": "2026-12-17T16:22:58+08:00",
+        "note": "BDT 1,282"
       },
       {
         "brand": "Foxter",
@@ -7112,7 +7112,7 @@
       }
     ]
   },
-  "gen_at": "2026-12-17T16:23:18+08:00",
+  "gen_at": "2026-12-21T12:41:44+08:00",
   "brand_metrics": {
     "computed_at": "2026-10-28T12:08:04+08:00",
     "method": "V2.9.47 (跟 V2.9.42 前端 5 Tab 跨 Tab 统一): score = (min(sku/20,1)*100*0.20) + (min(asp/30K,1)*100*0.30) + (high_tier_pct*100*0.20) + (min(max/50K,1)*100*0.20) + (in_stock_rate*100*0.10)",
@@ -8944,11 +8944,11 @@
   },
   "source_query": "V2.9.98-P1 safe_crawl playwright: 13 BD queries, source-scoped threshold + merge write",
   "data_freshness": {
-    "computed_at": "2026-12-17T16:23:18+08:00",
+    "computed_at": "2026-12-21T12:41:44+08:00",
     "bd": {
       "daraz_total": 74,
-      "daraz_fresh_today": 61,
-      "daraz_latest_scraped_at": "2026-12-17T16:23:16+08:00",
+      "daraz_fresh_today": 56,
+      "daraz_latest_scraped_at": "2026-12-21T12:41:43+08:00",
       "other_total": 116,
       "crawl_source": "playwright daraz bd, 13 queries"
     },
