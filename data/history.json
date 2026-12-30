@@ -158,7 +158,7 @@
       "phx_count": 18,
       "daraz_sku_count": 74,
       "other_sku_count": 116,
-      "fresh_today_count": 53,
+      "fresh_today_count": 59,
       "sources": [
         "safe_crawl"
       ],
@@ -331,5 +331,5 @@
       "note": "safe_crawl playwright"
     }
   ],
-  "last_updated": "2026-12-30T08:57:31+08:00"
+  "last_updated": "2026-12-30T09:00:28+08:00"
 }
